@@ -1,0 +1,44 @@
+[gd_resource type="Theme" format=3 uid="uid://cixoqwvs5hylt"]
+
+[ext_resource type="Texture2D" uid="uid://df6lbtr1b5l34" path="res://gfx/ui/Windows_Button.png" id="1_qa7hf"]
+[ext_resource type="FontFile" uid="uid://dopyb2gjo2mq8" path="res://fonts/Perfect DOS VGA 437 Win.ttf" id="1_xxbg1"]
+[ext_resource type="Texture2D" uid="uid://cynp1o8ft2vmk" path="res://gfx/ui/Windows_Button_Pressed.png" id="2_jkgan"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_qa7hf"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_ep62g"]
+content_margin_left = 4.0
+content_margin_right = 4.0
+texture = ExtResource("1_qa7hf")
+texture_margin_left = 2.0
+texture_margin_top = 2.0
+texture_margin_right = 2.0
+texture_margin_bottom = 2.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_to61q"]
+content_margin_left = 4.0
+content_margin_right = 4.0
+texture = ExtResource("2_jkgan")
+texture_margin_left = 2.0
+texture_margin_top = 2.0
+texture_margin_right = 2.0
+texture_margin_bottom = 2.0
+
+[resource]
+default_font = ExtResource("1_xxbg1")
+Button/colors/font_color = Color(0, 0, 0, 1)
+Button/colors/font_hover_color = Color(0, 0, 0, 1)
+Button/colors/font_pressed_color = Color(0, 0, 0, 1)
+Button/font_sizes/font_size = 12
+Button/styles/focus = SubResource("StyleBoxEmpty_qa7hf")
+Button/styles/hover = SubResource("StyleBoxTexture_ep62g")
+Button/styles/normal = SubResource("StyleBoxTexture_ep62g")
+Button/styles/pressed = SubResource("StyleBoxTexture_to61q")
+Label/colors/font_color = Color(0, 1, 0, 1)
+Label/font_sizes/font_size = 12
+MarginContainer/constants/margin_bottom = 10
+MarginContainer/constants/margin_left = 10
+MarginContainer/constants/margin_right = 10
+MarginContainer/constants/margin_top = 10
+RichTextLabel/colors/default_color = Color(0, 1, 0, 1)
+RichTextLabel/font_sizes/normal_font_size = 12

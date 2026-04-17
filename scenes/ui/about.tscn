@@ -1,0 +1,97 @@
+[gd_scene format=3 uid="uid://ct2lss7fhnbwh"]
+
+[ext_resource type="Theme" uid="uid://cixoqwvs5hylt" path="res://themes/ui_theme.tres" id="1_xf6rd"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_xf6rd"]
+font_size = 12
+
+[node name="About" type="PanelContainer" unique_id=1740436526]
+offset_right = 327.0
+offset_bottom = 289.0
+theme = ExtResource("1_xf6rd")
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=1601464307]
+layout_mode = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer" unique_id=2104177149]
+layout_mode = 2
+
+[node name="Title" type="Label" parent="MarginContainer/VBoxContainer" unique_id=848350032]
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+text = "Super-Duper Star Trek™"
+horizontal_alignment = 1
+
+[node name="HSeparator" type="HSeparator" parent="MarginContainer/VBoxContainer" unique_id=1909869010]
+layout_mode = 2
+
+[node name="Credits" type="GridContainer" parent="MarginContainer/VBoxContainer" unique_id=2068327716]
+layout_mode = 2
+columns = 2
+
+[node name="Label" type="Label" parent="MarginContainer/VBoxContainer/Credits" unique_id=936098895]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Original HP2000C version:"
+
+[node name="Label2" type="Label" parent="MarginContainer/VBoxContainer/Credits" unique_id=282816020]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Mike Mayfield"
+
+[node name="Label3" type="Label" parent="MarginContainer/VBoxContainer/Credits" unique_id=299849262]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "DEC BASIC-PLUS conversion:"
+
+[node name="Label4" type="Label" parent="MarginContainer/VBoxContainer/Credits" unique_id=1395969325]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "David Ahl & Mary Cole"
+
+[node name="Label5" type="Label" parent="MarginContainer/VBoxContainer/Credits" unique_id=816911003]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Godot Version:"
+
+[node name="Label6" type="Label" parent="MarginContainer/VBoxContainer/Credits" unique_id=2096004473]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Steve Karstensen"
+
+[node name="HSeparator2" type="HSeparator" parent="MarginContainer/VBoxContainer" unique_id=1189839541]
+layout_mode = 2
+
+[node name="About Header" type="Label" parent="MarginContainer/VBoxContainer" unique_id=1534517335]
+layout_mode = 2
+text = "About:"
+label_settings = SubResource("LabelSettings_xf6rd")
+horizontal_alignment = 1
+
+[node name="About Text" type="ScrollContainer" parent="MarginContainer/VBoxContainer" unique_id=942094878]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/VBoxContainer/About Text" unique_id=441583333]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Excerpt" type="Label" parent="MarginContainer/VBoxContainer/About Text/VBoxContainer" unique_id=933415005]
+custom_minimum_size = Vector2(299, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "   \"Many versions of Star Trek have been kicking around various college campuses since the late sixties.  I recall playing one at Carnegie-Mellon Univ. in 1967 or 68, and a very different one at Berkeley.  However, these were a far cry from the one written by Mike Mayfield of Centerline Engineering and/or Custom Data.  This was written for an HP2000C and completed in October 1972.  It became the 'standard' Star Trek in February 1973 when it was put in the HP contributed program library and onto a number of HP Data Center machines.
+   In the summer of 1973, I converted the HP version to BASIC-PLUS for DEC's RSTS-11 compiler and added a few bits and pieces while I was at it.  Mary Cole at DEC contributed enormously to this task too.  Later that year I published ir under the name SPACWR (Space War - in retrospect, an incorrect name) in my book 101 Basic Computer Games.  It is difficult today to find an interactive computer installation that does not have one of these versions of Star Trek available.\""
+autowrap_mode = 3
+
+[node name="Attribution" type="Label" parent="MarginContainer/VBoxContainer/About Text/VBoxContainer" unique_id=1237101177]
+custom_minimum_size = Vector2(299, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "- from \"Basic Computer Games (Microcomputer Edition)\" (1978) by David Ahl"
+horizontal_alignment = 2
+autowrap_mode = 3
+
+[node name="Button" type="Button" parent="MarginContainer/VBoxContainer" unique_id=1192797833]
+layout_mode = 2
+text = "OK"

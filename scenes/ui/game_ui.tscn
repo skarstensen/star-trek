@@ -1,0 +1,200 @@
+[gd_scene format=3 uid="uid://73nabqorlppr"]
+
+[ext_resource type="Texture2D" uid="uid://5n8um5h5dn5h" path="res://gfx/ui/ui_background.png" id="1_gwk6t"]
+[ext_resource type="Theme" uid="uid://cixoqwvs5hylt" path="res://themes/ui_theme.tres" id="1_xjfbv"]
+[ext_resource type="PackedScene" uid="uid://bak0w6lwdr1h0" path="res://scenes/ui/command_button.tscn" id="3_bma8u"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_bma8u"]
+bg_color = Color(0.6509804, 0.6509804, 0.6509804, 1)
+corner_detail = 1
+
+[node name="Game UI" type="TextureRect" unique_id=1605616820]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("1_xjfbv")
+texture = ExtResource("1_gwk6t")
+
+[node name="Main Display" type="HBoxContainer" parent="." unique_id=180320656]
+layout_mode = 0
+offset_left = 17.0
+offset_top = 17.0
+offset_right = 496.0
+offset_bottom = 246.0
+
+[node name="Left Display" type="MarginContainer" parent="Main Display" unique_id=1199979758]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Statistics" type="MarginContainer" parent="Main Display" unique_id=1429350067]
+layout_mode = 2
+
+[node name="GridContainer" type="GridContainer" parent="Main Display/Statistics" unique_id=314731710]
+layout_mode = 2
+theme_override_constants/h_separation = 10
+columns = 2
+
+[node name="Stardate Label" type="Label" parent="Main Display/Statistics/GridContainer" unique_id=625945174]
+layout_mode = 2
+text = "Stardate"
+
+[node name="Stardate Value" type="Label" parent="Main Display/Statistics/GridContainer" unique_id=373279340]
+layout_mode = 2
+text = "0000"
+horizontal_alignment = 2
+
+[node name="Condition Label" type="Label" parent="Main Display/Statistics/GridContainer" unique_id=115348459]
+layout_mode = 2
+text = "Condition"
+
+[node name="Condition Value" type="RichTextLabel" parent="Main Display/Statistics/GridContainer" unique_id=1706968039]
+layout_mode = 2
+bbcode_enabled = true
+text = "Green"
+fit_content = true
+scroll_active = false
+autowrap_mode = 2
+horizontal_alignment = 2
+vertical_alignment = 1
+
+[node name="Quadrant Label" type="Label" parent="Main Display/Statistics/GridContainer" unique_id=464275208]
+layout_mode = 2
+text = "Quadrant"
+
+[node name="Quadrant Value" type="Label" parent="Main Display/Statistics/GridContainer" unique_id=669495258]
+layout_mode = 2
+text = "(0, 0)"
+horizontal_alignment = 2
+
+[node name="Sector Label" type="Label" parent="Main Display/Statistics/GridContainer" unique_id=735872736]
+layout_mode = 2
+text = "Sector"
+
+[node name="Sector Value" type="Label" parent="Main Display/Statistics/GridContainer" unique_id=1299388784]
+layout_mode = 2
+text = "(0, 0)"
+horizontal_alignment = 2
+
+[node name="Torpedoes Label" type="Label" parent="Main Display/Statistics/GridContainer" unique_id=1117350679]
+layout_mode = 2
+text = "Photon Torpedoes"
+
+[node name="Torpedoes Value" type="Label" parent="Main Display/Statistics/GridContainer" unique_id=1572196147]
+layout_mode = 2
+text = "0"
+horizontal_alignment = 2
+
+[node name="Energy Label" type="Label" parent="Main Display/Statistics/GridContainer" unique_id=1435668333]
+layout_mode = 2
+text = "Total Energy"
+
+[node name="Energy Value" type="Label" parent="Main Display/Statistics/GridContainer" unique_id=2112922578]
+layout_mode = 2
+text = "0"
+horizontal_alignment = 2
+
+[node name="Shields Label" type="Label" parent="Main Display/Statistics/GridContainer" unique_id=66683086]
+layout_mode = 2
+text = "Shields"
+
+[node name="Shields Value" type="Label" parent="Main Display/Statistics/GridContainer" unique_id=1215884865]
+layout_mode = 2
+text = "0"
+horizontal_alignment = 2
+
+[node name="Threats Label" type="Label" parent="Main Display/Statistics/GridContainer" unique_id=1186796742]
+layout_mode = 2
+text = "Threats Remaining"
+
+[node name="Threats Value" type="Label" parent="Main Display/Statistics/GridContainer" unique_id=1878620793]
+layout_mode = 2
+text = "0"
+horizontal_alignment = 2
+
+[node name="Console" type="ScrollContainer" parent="." unique_id=508661722]
+layout_mode = 0
+offset_left = 17.0
+offset_top = 263.0
+offset_right = 624.0
+offset_bottom = 343.0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Console" unique_id=2027824265]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Commands" type="PanelContainer" parent="." unique_id=12679375]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -127.0
+offset_top = 17.0
+offset_right = -16.0
+offset_bottom = 249.0
+grow_horizontal = 0
+theme_override_styles/panel = SubResource("StyleBoxFlat_bma8u")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Commands" unique_id=1532995612]
+layout_mode = 2
+
+[node name="Navigation" parent="Commands/VBoxContainer" unique_id=732858339 instance=ExtResource("3_bma8u")]
+layout_mode = 2
+text = "Navigation"
+
+[node name="HSeparator" type="HSeparator" parent="Commands/VBoxContainer" unique_id=1594262595]
+layout_mode = 2
+
+[node name="Sensors" type="Label" parent="Commands/VBoxContainer" unique_id=1697105828]
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+text = "Sensors"
+
+[node name="Short-Range Sensor Scan" parent="Commands/VBoxContainer" unique_id=1310060606 instance=ExtResource("3_bma8u")]
+layout_mode = 2
+text = "Short Range"
+
+[node name="Long-Range Sensor Scan" parent="Commands/VBoxContainer" unique_id=2104930235 instance=ExtResource("3_bma8u")]
+layout_mode = 2
+text = "Long Range"
+
+[node name="HSeparator2" type="HSeparator" parent="Commands/VBoxContainer" unique_id=1230392271]
+layout_mode = 2
+
+[node name="Weapons" type="Label" parent="Commands/VBoxContainer" unique_id=847989852]
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+text = "Weapons"
+
+[node name="Phasers" parent="Commands/VBoxContainer" unique_id=1734624480 instance=ExtResource("3_bma8u")]
+layout_mode = 2
+text = "Phasers"
+
+[node name="Photon Torpedoes" parent="Commands/VBoxContainer" unique_id=2071322247 instance=ExtResource("3_bma8u")]
+layout_mode = 2
+text = "Phot. Torpedo"
+
+[node name="HSeparator3" type="HSeparator" parent="Commands/VBoxContainer" unique_id=727871344]
+layout_mode = 2
+
+[node name="Shields" parent="Commands/VBoxContainer" unique_id=96815475 instance=ExtResource("3_bma8u")]
+layout_mode = 2
+text = "Shields"
+
+[node name="Damage Report" parent="Commands/VBoxContainer" unique_id=1895511539 instance=ExtResource("3_bma8u")]
+layout_mode = 2
+text = "Damage Report"
+
+[node name="Computer" parent="Commands/VBoxContainer" unique_id=1678619172 instance=ExtResource("3_bma8u")]
+layout_mode = 2
+text = "Computer"
+
+[editable path="Commands/VBoxContainer/Navigation"]
+[editable path="Commands/VBoxContainer/Short-Range Sensor Scan"]
+[editable path="Commands/VBoxContainer/Long-Range Sensor Scan"]
+[editable path="Commands/VBoxContainer/Phasers"]
+[editable path="Commands/VBoxContainer/Photon Torpedoes"]
+[editable path="Commands/VBoxContainer/Shields"]
+[editable path="Commands/VBoxContainer/Damage Report"]
+[editable path="Commands/VBoxContainer/Computer"]

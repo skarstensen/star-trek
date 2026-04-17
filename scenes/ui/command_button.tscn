@@ -1,0 +1,40 @@
+[gd_scene format=3 uid="uid://bak0w6lwdr1h0"]
+
+[ext_resource type="Script" uid="uid://dclxyvaflqsdy" path="res://scripts/ui/command_button.gd" id="1_nckc4"]
+[ext_resource type="Texture2D" uid="uid://df2h33botkb1b" path="res://gfx/ui/command_button_icons.png" id="2_iyxgo"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_d3tqh"]
+atlas = ExtResource("2_iyxgo")
+region = Rect2(0, 0, 8, 8)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_iyxgo"]
+atlas = ExtResource("2_iyxgo")
+region = Rect2(8, 0, 8, 8)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dup4w"]
+atlas = ExtResource("2_iyxgo")
+region = Rect2(16, 0, 8, 8)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_d5chh"]
+atlas = ExtResource("2_iyxgo")
+region = Rect2(24, 0, 8, 8)
+
+[node name="Button" type="Button" unique_id=494165464]
+offset_right = 143.0
+offset_bottom = 31.0
+size_flags_horizontal = 3
+size_flags_vertical = 4
+text = "Button Text"
+icon = SubResource("AtlasTexture_d3tqh")
+alignment = 0
+script = ExtResource("1_nckc4")
+button_light_green = SubResource("AtlasTexture_d3tqh")
+button_light_red = SubResource("AtlasTexture_iyxgo")
+button_light_bright_green = SubResource("AtlasTexture_dup4w")
+button_light_off = SubResource("AtlasTexture_d5chh")
+
+[connection signal="button_down" from="." to="." method="_on_button_down"]
+[connection signal="button_up" from="." to="." method="_on_button_up"]
+[connection signal="mouse_entered" from="." to="." method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="." to="." method="_on_mouse_exited"]
+[connection signal="pressed" from="." to="." method="_on_pressed"]
